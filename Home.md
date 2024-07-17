@@ -7,7 +7,7 @@ See [Onboarding](https://github.com/joechanlab/lab_wiki/wiki/Onboarding)
 ## Setting up your workspace
 Joe provides laptops and monitors for PhD students (after rotations) and postdocs. Please tell Christina if you have any special hardware preferences a couple of months before arriving. 
 
-After your laptop arrives, IT will take 2-3 days to set it up. After you pick up your computer, you can submit a ticket on The Spot to solve IT issues, install GlobalVPN for connecting to MSK servers from home, or add Follow Me Printing to allow you to use multiple printers across MSK (including the fast and high-quality printer next to Kate).
+After your laptop arrives, IT will take 2-3 days to set it up. After you pick up your computer, you can submit a ticket on The Spot to solve IT issues, install GlobalVPN for connecting to MSK servers from home, or add Follow Me Printing to allow you to use multiple printers across MSK.
 
 IT asks that you do not save any files locally, but to your pre-installed OneDrive folder. OneDrive accommodates a normal local folder structure, but syncs files continuously with your OneDrive cloud account, providing security, backup and portable access via OneMSK or OneDrive online.
 
