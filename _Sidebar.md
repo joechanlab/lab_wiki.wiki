@@ -1,7 +1,7 @@
 [Home][home]
 * [Onboarding][onboarding]
 * [HPC][hpc]
-* [Lab meeting][labmeeting]
+* [Lab meeting schedule][labmeeting]
 
 [home]: https://github.com/joechanlab/lab_wiki/wiki
 [onboarding]: https://github.com/joechanlab/lab_wiki/wiki/onboarding
