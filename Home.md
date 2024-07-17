@@ -23,10 +23,12 @@ All computers initialized by IT contain the suite of Microsoft Office tools, inc
 * Illustrator account through Adobe Creative Cloud. Use your MSK credentials to log in, then download Illustrator
 
 ## MSK online resources
+Quick launch for the following sites is available [here](https://mskoffice.mskcc.org): 
 * Workday is your portal for employment records
 * OneMSK is a large online database that allows you to search for people, policies and documents across MSK
 * The Spot is used to submit helpdesk tickets for most IT or HR related matters
-* Connecting to an MSK server (in office or via VPN) gives you institutional access to online journals and the SCOPUS and Web of Science citation databases
+
+Connecting to an MSK server (in office or via VPN) gives you institutional access to online journals and the SCOPUS and Web of Science citation databases
 
 ## E-mail
 Never send any personal health information (PHI) of any kind (e.g. patient or human subject names, Medical Record Numbers, addresses, etc.) from a non-MSK e-mail. Always use "MSKSecure" when emailing PHI outside of MSK (to authorized recipients only).
