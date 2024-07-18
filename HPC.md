@@ -17,3 +17,26 @@ The following channels exist on the MSKCC Slack workspace to deal with issues re
 
 * hpc_mskcc: Support for all things HPC.
 * hpc-ondemand: Support for any On Demand service provided by HPC (e.g. Lilac On Demand).
+
+## IRIS
+### SSH
+Enter the following in your command line interface:
+```bash
+ssh <MSKusername>@islogin01.mskcc.org
+```
+When prompted, enter your MSK password to log in to the cluster.
+
+### Storage
+* Home Directory: Located at `/home/$USER`, this directory has a limit of 100GB.
+* Compute Storage: Located at `/data1/chanj3`, the current quota for the lab is set at 20TB.
+* Software Storage: Located at `/usersoftware/chanj3`, your lab has 100GB space allocated.
+* Scratch Space: Located at `/scratch/chanj3`, your lab has 1TB of Flash storage allocated.
+
+### Data transfer 
+This is the data transfer node which you can utilize for copying and transferring files: `isxfer01.mskcc.org`
+
+### Open OnDemand
+For any applications that need a graphical interface, we highly recommend using our web-based tool Open OnDemand via this link: https://isvood001.mskcc.org/pun/sys/dashboard; this allows users to launch different applications within an interactive job on the cluster. 
+
+### User Documentation
+For more detailed information about using the cluster, please feel free to refer to the user documentation attached [here](https://github.mskcc.org/pages/HPC/userdocs/)
