@@ -80,5 +80,5 @@ Screen session should then open
 ```
 rsync -avLP <MSKusername>@lilac-xfer01:/path/to/source/data/in/lilac /path/to/destination/in/iris > /home/<MSKusername>/logs/rsync_lilac_to_iris.log
 ```
-Then pressing ctrl+A+D to detach from the screen session, and tail -f /home/<MSKusername>/logs/rsync_lilac_to_iris.log
+Then pressing ctrl+A+D to detach from the screen session, and `tail -f /home/<MSKusername>/logs/rsync_lilac_to_iris.log`
 to inspect the progress of the rsync. 
