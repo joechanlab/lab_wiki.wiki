@@ -43,6 +43,7 @@ For more detailed information about using the cluster, please feel free to refer
 
 ## Transfer data between Lilac and Iris
 
+### Generate SSH key pair
 To transfer data from Lilac to Iris, you'd first need to generate an SSH key pair in your home directory on Iris itself, and then add that newly created public key to your authorized_keys file on Lilac.
 
 * First on the Iris transfer node:
@@ -50,26 +51,27 @@ To transfer data from Lilac to Iris, you'd first need to generate an SSH key pai
 ssh <MSKusername>@isxfer01.mskcc.org
 ssh-keygen
 ```
-Saving it under the default location under /home/<MSKusername>/.ssh/id_rsa should be ok, or you could rename it as desired.
-* Copy the generated public key
-* On the Lilac transfer node
+Saving it under the default location under `/home/<MSKusername>/.ssh/id_rsa` should be ok, or you could rename it as desired.
+* Copy the generated public key. On the Lilac transfer node
 ```
 ssh <MSKusername>@lilac-xfer01.mskcc.org
 vim /home/<MSKusername>/.ssh/authorized_keys
 ```
-(And paste the public key output from before and save)
+And paste the public key output from before and save
 
 * You should then be able to ssh from isxfer01 to lilac-xfer01
 ```
 ssh <MSKusername>@isxfer01.mskcc.org
 ```
-* And once logged in to isxfer01,
+* And once logged in to isxfer01 by
 ```
 ssh <MSKusername>@lilac-xfer01.mskcc.org
 ```
+You should in theory be good to go to initiate the rsync! 
 
-If it successfully logs you in, then you should in theory be good to go to initiate the rsync! I'd suggest doing any transfers within a screen session on isxfer01. I also recommend logging the verbose output of the rsync - you could create a "logs" folder or something similar under /data1/<MSKusername>or your home directory.
-So for example, you could do:
+### rysnc
+Doing any transfers within a screen session on isxfer01. I also recommend logging the verbose output of the rsync - you could create a "logs" folder or something similar under your home directory or `/data1/chanj3`.
+
 ```
 ssh <MSKusername>@isxfer01.mskcc.org
 screen -S rsync_lilac_to_iris
