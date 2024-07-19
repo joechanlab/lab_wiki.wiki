@@ -18,7 +18,7 @@ The following channels exist on the MSKCC Slack workspace to deal with issues re
 * hpc_mskcc: Support for all things HPC.
 * hpc-ondemand: Support for any On Demand service provided by HPC (e.g. Lilac On Demand).
 
-## IRIS
+## Iris
 ### SSH
 Enter the following in your command line interface:
 ```bash
@@ -40,3 +40,43 @@ For any applications that need a graphical interface, we highly recommend using 
 
 ### User Documentation
 For more detailed information about using the cluster, please feel free to refer to the user documentation attached [here](https://github.mskcc.org/pages/HPC/userdocs/)
+
+## Transfer data between Lilac and Iris
+
+To transfer data from Lilac to Iris, you'd first need to generate an SSH key pair in your home directory on Iris itself, and then add that newly created public key to your authorized_keys file on Lilac.
+
+* First on the Iris transfer node:
+```
+ssh <MSKusername>@isxfer01.mskcc.org
+ssh-keygen
+```
+Saving it under the default location under /home/<MSKusername>/.ssh/id_rsa should be ok, or you could rename it as desired.
+* Copy the generated public key
+* On the Lilac transfer node
+```
+ssh <MSKusername>@lilac-xfer01.mskcc.org
+vim /home/<MSKusername>/.ssh/authorized_keys
+```
+(And paste the public key output from before and save)
+
+* You should then be able to ssh from isxfer01 to lilac-xfer01
+```
+ssh <MSKusername>@isxfer01.mskcc.org
+```
+* And once logged in to isxfer01,
+```
+ssh <MSKusername>@lilac-xfer01.mskcc.org
+```
+
+If it successfully logs you in, then you should in theory be good to go to initiate the rsync! I'd suggest doing any transfers within a screen session on isxfer01. I also recommend logging the verbose output of the rsync - you could create a "logs" folder or something similar under /data1/<MSKusername>or your home directory.
+So for example, you could do:
+```
+ssh <MSKusername>@isxfer01.mskcc.org
+screen -S rsync_lilac_to_iris
+```
+Screen session should then open
+```
+rsync -avLP <MSKusername>@lilac-xfer01:/path/to/source/data/in/lilac /path/to/destination/in/iris > /home/<MSKusername>/logs/rsync_lilac_to_iris.log
+```
+Then pressing ctrl+A+D to detach from the screen session, and tail -f /home/<MSKusername>/logs/rsync_lilac_to_iris.log
+to inspect the progress of the rsync. 
