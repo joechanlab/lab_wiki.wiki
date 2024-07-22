@@ -5,6 +5,7 @@
 
 [Analysis tips and tricks][analysis]
 * [GitHub][github]
+* [nf-scrnaseq][pipeline]
 
 [home]: https://github.com/joechanlab/lab_wiki/wiki
 [onboarding]: https://github.com/joechanlab/lab_wiki/wiki/onboarding
@@ -12,3 +13,4 @@
 [labmeeting]: https://github.com/joechanlab/lab_wiki/wiki/Lab-meeting
 [analysis]: https://github.com/joechanlab/lab_wiki/wiki/Analysis-Tips-and-Tricks
 [github]: https://github.com/joechanlab/lab_wiki/wiki/GitHub
+[pipeline]: https://github.com/joechanlab/lab_wiki/wiki/Single%E2%80%90cell-RNA%E2%80%90seq-preprocessing-nextflow-pipeline-(Iris)
