@@ -41,6 +41,10 @@ For any applications that need a graphical interface, we highly recommend using 
 ### User Documentation
 For more detailed information about using the cluster, please feel free to refer to the user documentation attached [here](https://github.mskcc.org/pages/HPC/userdocs/)
 
+* Partitions: https://github.mskcc.org/pages/HPC/userdocs/scheduler/slurm/partitions.html
+* Job submission: https://github.mskcc.org/pages/HPC/userdocs/scheduler/slurm/submitting-jobs-slurm.html
+
+
 ## Transfer data between Lilac and Iris
 
 ### Generate SSH key pair
