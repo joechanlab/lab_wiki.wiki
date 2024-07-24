@@ -1,6 +1,7 @@
 [Home][home]
 * [Onboarding][onboarding]
 * [HPC][hpc]
+   * [Partitions][partitions]
    * [Singularity][singularity]
    * [Conda][conda]
    * [Snapshots][snapshots]
@@ -17,6 +18,7 @@
 [analysis]: https://github.com/joechanlab/lab_wiki/wiki/Analysis-Tips-and-Tricks
 [github]: https://github.com/joechanlab/lab_wiki/wiki/GitHub
 [pipeline]: https://github.com/joechanlab/lab_wiki/wiki/Single%E2%80%90cell-RNA%E2%80%90seq-preprocessing-nextflow-pipeline-(Iris)
+[partitions]: https://github.com/joechanlab/lab_wiki/wiki/Iris-partitions
 [singularity]: https://github.com/joechanlab/lab_wiki/wiki/Singularity-on-Iris
 [conda]: https://github.com/joechanlab/lab_wiki/wiki/Conda-environment-on-Iris
 [snapshots]: https://github.com/joechanlab/lab_wiki/wiki/Snapshots
