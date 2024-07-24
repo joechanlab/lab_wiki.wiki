@@ -12,3 +12,8 @@ conda activate /usersoftware/chanj3/<env_name>
 ```bash
 conda create --prefix /usersoftware/chanj3/<env_name>
 ```
+
+## Register the python kernel to Jupyter
+```bash
+python -m ipykernel install --user
+```
