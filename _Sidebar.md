@@ -1,6 +1,7 @@
 [Home][home]
 * [Onboarding][onboarding]
 * [HPC][hpc]
+   * [Singularity][singularity]
 * [Lab meeting schedule][labmeeting]
 
 [Analysis tips and tricks][analysis]
@@ -14,3 +15,4 @@
 [analysis]: https://github.com/joechanlab/lab_wiki/wiki/Analysis-Tips-and-Tricks
 [github]: https://github.com/joechanlab/lab_wiki/wiki/GitHub
 [pipeline]: https://github.com/joechanlab/lab_wiki/wiki/Single%E2%80%90cell-RNA%E2%80%90seq-preprocessing-nextflow-pipeline-(Iris)
+[singularity]: https://github.com/joechanlab/lab_wiki/wiki/Singularity
