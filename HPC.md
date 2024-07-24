@@ -39,9 +39,9 @@ This is the data transfer node which you can utilize for copying and transferrin
 For any applications that need a graphical interface, we highly recommend using our web-based tool Open OnDemand via this link: https://isvood001.mskcc.org/pun/sys/dashboard; this allows users to launch different applications within an interactive job on the cluster. 
 
 ### User Documentation
-For more detailed information about using the cluster, please feel free to refer to the user documentation attached [here](https://github.mskcc.org/pages/HPC/userdocs/)
+For more detailed information about using the cluster, please feel free to refer to the user documentation attached [here](https://github.mskcc.org/pages/HPC/userdocs/). 
 
-* Partitions: https://github.mskcc.org/pages/HPC/userdocs/scheduler/slurm/partitions.html
+* Partitions: https://github.com/joechanlab/lab_wiki/wiki/Iris-partitions
 * Job submission: https://github.mskcc.org/pages/HPC/userdocs/scheduler/slurm/submitting-jobs-slurm.html
 
 
