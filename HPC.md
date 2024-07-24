@@ -86,3 +86,6 @@ rsync -avLP <MSKusername>@lilac-xfer01:/path/to/source/data/in/lilac /data1/chan
 ```
 Then pressing ctrl+A+D to detach from the screen session, and `tail -f /home/<MSKusername>/logs/rsync_lilac_to_iris.log`
 to inspect the progress of the rsync. 
+
+# Tools
+* Singularity: https://github.com/joechanlab/lab_wiki/wiki/Singularity
