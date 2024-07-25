@@ -16,5 +16,5 @@ conda create --prefix /usersoftware/chanj3/<env_name>
 ## Register the python kernel to Jupyter
 ```bash
 conda install ipykernel
-python -m ipykernel install --user
+python -m ipykernel install --user --display-name "<Display Name>"
 ```
