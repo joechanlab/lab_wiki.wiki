@@ -9,6 +9,7 @@
 
 [Analysis tips and tricks][analysis]
 * [GitHub][github]
+* [VS Code][vscode]
 * [nf-scrnaseq][pipeline]
 
 [home]: https://github.com/joechanlab/lab_wiki/wiki
@@ -22,3 +23,4 @@
 [singularity]: https://github.com/joechanlab/lab_wiki/wiki/Singularity-on-Iris
 [conda]: https://github.com/joechanlab/lab_wiki/wiki/Conda-environment-on-Iris
 [snapshots]: https://github.com/joechanlab/lab_wiki/wiki/Snapshots
+[vscode]: https://github.com/joechanlab/lab_wiki/wiki/Visual-Studio-Code
