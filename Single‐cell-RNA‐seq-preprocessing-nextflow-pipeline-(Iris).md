@@ -28,6 +28,6 @@ module load gcc
 module load cuda
 export NXF_SINGULARITY_CACHEDIR="/usersoftware/chanj3/singularity" # pre-downloaded singularity images
 cd nf-scrnaseq
-nextflow run ./main.nf -resume -profile iris -params-file ./params.yml -w "/scratch/chanj3/<MSKusername>/work"
+nextflow run ./main.nf -resume -profile iris -params-file <path to params.yml> -w "/scratch/chanj3/<MSKusername>/work"
 ```
 
