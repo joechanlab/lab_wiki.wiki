@@ -13,5 +13,10 @@ Put in "New equipment order guide" [Spot ticket](https://thespot.mskcc.org/esc?i
 ## Lab mailing list
 Admin will email invite you to lab meetings and add you to the lab zzPDL
 
-## Misc
+## Lab drive
+* Put in "Request Access to a Shared Drive" [Spot Ticket](https://thespot.mskcc.org/esc?id=sc_cat_item&table=sc_cat_item&sys_id=0f937ad3dbc86410636a0e85ca96191b&recordUrl=com.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1&sysparm_id=0f937ad3dbc86410636a0e85ca96191b)
+* Request For: SKI Folder
+* Drive Path: \\rtssdc\chanjlab
+
+## Lab website bio
 new lab members: please send in a bio and photo of yourself for the lab website
