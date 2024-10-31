@@ -32,4 +32,5 @@ You need to have GitHub copilot subscription or apply for [GitHub Education](htt
 
 ## Jupyter notebooks
 Install Jupyter extension in VS Code: Extension > Jupyter > Install in SSH (need to do this for both login and compute node) 
+
 Jupyter kernel management: https://code.visualstudio.com/docs/datascience/jupyter-kernel-management
