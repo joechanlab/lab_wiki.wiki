@@ -31,4 +31,5 @@ Install GitHub copilot extension in VS Code: Extension > GitHub copilot > Instal
 You need to have GitHub copilot subscription or apply for [GitHub Education](https://github.com/joechanlab/lab_wiki/wiki/GitHub) to have free access. 
 
 ## Jupyter notebooks
-Install Jupyter extension in VS Code: Extension > Jupyter > Install in SSH
+Install Jupyter extension in VS Code: Extension > Jupyter > Install in SSH (need to do this for both login and compute node) 
+Jupyter kernel management: https://code.visualstudio.com/docs/datascience/jupyter-kernel-management
