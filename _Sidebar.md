@@ -7,10 +7,10 @@
    * [Snapshots][snapshots]
 * [Lab meeting schedule][labmeeting]
 
-[Analysis tips and tricks][analysis]
-* [GitHub][github]
-* [VS Code][vscode]
-* [nf-scrnaseq][pipeline]
+* [Analysis tips and tricks][analysis]
+   * [GitHub][github]
+   * [VS Code][vscode]
+   * [nf-scrnaseq][pipeline]
 
 [home]: https://github.com/joechanlab/lab_wiki/wiki
 [onboarding]: https://github.com/joechanlab/lab_wiki/wiki/onboarding
