@@ -1,12 +1,11 @@
 [Home][home]
 * [Onboarding][onboarding]
+* [Lab meeting schedule][labmeeting]
 * [HPC][hpc]
    * [Partitions][partitions]
    * [Singularity][singularity]
    * [Conda][conda]
    * [Snapshots][snapshots]
-* [Lab meeting schedule][labmeeting]
-
 * [Analysis tips and tricks][analysis]
    * [GitHub][github]
    * [VS Code][vscode]
