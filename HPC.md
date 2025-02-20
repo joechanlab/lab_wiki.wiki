@@ -19,6 +19,9 @@ The following channels exist on the MSKCC Slack workspace to deal with issues re
 * hpc-ondemand: Support for any On Demand service provided by HPC (e.g. Lilac On Demand).
 
 ## Iris
+
+The official user documentation is located [here](https://github.mskcc.org/pages/HPC/userdocs/clusters/iris_2.html)
+
 ### SSH
 Enter the following in your command line interface:
 ```bash
