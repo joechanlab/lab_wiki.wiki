@@ -15,3 +15,15 @@
 For example, let's say I've designed a job with checkpoints, and I want it to run whenever a particular server type is available, but I'm okay with if Slurm needs to stop my job to let a high-priority job run. If a high-priority job is submitted by someone else (say, they have priority in their own partition for that server), since my job is preemptable, Slurm will stop my job and start the other user's. Once the resources become available again, my job will restart from the last checkpoint.
 
 See more details here: https://github.mskcc.org/pages/HPC/userdocs/scheduler/slurm/partitions.html
+
+## partition limit
+
+`scontrol show partition <partition_name>`
+
+## Group user limit
+
+`sacctmgr show assoc account=chanj3 format=User,Partition,Account,QOS,GrpTRES,MaxTRES,MaxJobs`
+
+## Fairshare priority 
+
+`sprio -u $USER`
