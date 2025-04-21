@@ -30,6 +30,13 @@ Install GitHub copilot extension in VS Code: Extension > GitHub copilot > Instal
 
 You need to have GitHub copilot subscription or apply for [GitHub Education](https://github.com/joechanlab/lab_wiki/wiki/GitHub) to have free access. 
 
+## ChatGPT
+Install ChatGPT extension in VS Code: Extension > ChatGPT - Work with Code on macOS
+
+Install ChatGPT desktop App
+
+Option + Space to allow ChatGPT to access code in active editor panes. 
+
 ## Jupyter notebooks
 Install Jupyter extension in VS Code: Extension > Jupyter > Install in SSH (need to do this for both login and compute node) 
 
