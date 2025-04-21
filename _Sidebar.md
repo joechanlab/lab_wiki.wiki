@@ -8,7 +8,7 @@
    * [Snapshots][snapshots]
 * [Analysis tips and tricks][analysis]
    * [GitHub][github]
-   * [VS Code][vscode]
+   * [VS Code/Cursor][vscode]
    * [nf-scrnaseq][pipeline]
 
 [home]: https://github.com/joechanlab/lab_wiki/wiki
