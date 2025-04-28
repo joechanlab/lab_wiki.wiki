@@ -16,17 +16,23 @@ For example, let's say I've designed a job with checkpoints, and I want it to ru
 
 See more details here: https://github.mskcc.org/pages/HPC/userdocs/scheduler/slurm/partitions.html
 
-## partition limit
+## `chanj3` partition limit
 
-`scontrol show partition <partition_name>`
-
-## Group user limit
-
-`sacctmgr show assoc account=chanj3 format=User,Partition,Account,QOS,GrpTRES,MaxTRES,MaxJobs`
-
-## Fairshare priority 
-
-`sprio -u $USER`
+`scontrol show partition chanj3`
+```
+PartitionName=chanj3
+   AllowGroups=ALL AllowAccounts=hpcadmins,chanj3 AllowQos=ALL
+   AllocNodes=ALL Default=NO QoS=N/A
+   DefaultTime=02:00:00 DisableRootJobs=NO ExclusiveUser=NO ExclusiveTopo=NO GraceTime=0 Hidden=NO
+   MaxNodes=UNLIMITED MaxTime=7-00:00:00 MinNodes=0 LLN=NO MaxCPUsPerNode=UNLIMITED MaxCPUsPerSocket=UNLIMITED
+   Nodes=iscf018,isch002
+   PriorityJobFactor=1 PriorityTier=2 RootOnly=NO ReqResv=NO OverSubscribe=NO
+   OverTimeLimit=NONE PreemptMode=OFF
+   State=UP TotalCPUs=128 TotalNodes=2 SelectTypeParameters=NONE
+   JobDefaults=DefCpuPerGPU=1
+   DefMemPerCPU=2048 MaxMemPerNode=UNLIMITED
+   TRES=cpu=120,mem=2062533M,node=2,billing=120,gres/gpu=8,gres/gpu:h100=4,gres/gpu:l40s=4
+```
 
 ## Request for GPUs from `chanj3` partition
 
@@ -36,3 +42,12 @@ Interactively:
 srun -p chanj3 -w iscf018 --gpus=1 --pty bash # L40S GPU
 srun -p chanj3 -w isch002 --gpus=1 --pty bash # H100 GPU
 ```
+
+## Group user limit
+
+`sacctmgr show assoc account=chanj3 format=User,Partition,Account,QOS,GrpTRES,MaxTRES,MaxJobs`
+
+## Fairshare priority 
+
+`sprio -u $USER`
+
