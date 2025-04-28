@@ -27,3 +27,12 @@ See more details here: https://github.mskcc.org/pages/HPC/userdocs/scheduler/slu
 ## Fairshare priority 
 
 `sprio -u $USER`
+
+## Request for GPUs from `chanj3` partition
+
+Interactively:
+
+```
+srun -p chanj3 -w iscf018 --gpus=1 --pty bash # L40S GPU
+srun -p chanj3 -w isch002 --gpus=1 --pty bash # H100 GPU
+```
