@@ -6,6 +6,7 @@
    * [Singularity][singularity]
    * [Conda][conda]
    * [Snapshots][snapshots]
+   * [Sailpoint][sailpoint]
 * [Analysis tips and tricks][analysis]
    * [GitHub][github]
    * [VS Code/Cursor][vscode]
@@ -23,3 +24,4 @@
 [conda]: https://github.com/joechanlab/lab_wiki/wiki/Conda-environment-on-Iris
 [snapshots]: https://github.com/joechanlab/lab_wiki/wiki/Snapshots
 [vscode]: https://github.com/joechanlab/lab_wiki/wiki/Visual-Studio-Code-Cursor
+[sailpoint]: https://github.com/joechanlab/lab_wiki/wiki/SailPoint-Group-Management-(for-Admin)
