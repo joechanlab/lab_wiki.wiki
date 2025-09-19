@@ -11,6 +11,7 @@
    * [GitHub][github]
    * [VS Code/Cursor][vscode]
    * [nf-scrnaseq][pipeline]
+   * [Enterprise AI portal][ai]
 
 [home]: https://github.com/joechanlab/lab_wiki/wiki
 [onboarding]: https://github.com/joechanlab/lab_wiki/wiki/onboarding
@@ -25,3 +26,4 @@
 [snapshots]: https://github.com/joechanlab/lab_wiki/wiki/Snapshots
 [vscode]: https://github.com/joechanlab/lab_wiki/wiki/Visual-Studio-Code-Cursor
 [sailpoint]: https://github.com/joechanlab/lab_wiki/wiki/SailPoint-Group-Management-(for-Admin)
+[ai]: https://github.com/joechanlab/lab_wiki/wiki/Enterprise-AI-portal
