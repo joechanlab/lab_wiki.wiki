@@ -1,3 +1,6 @@
+# OpenOnDemand VSCode
+https://isvood001.mskcc.org/pun/sys/dashboard/batch_connect/sys/vscode/session_contexts/new
+
 # Remote development
 
 ## Connect to login node
