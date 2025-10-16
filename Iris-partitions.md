@@ -48,8 +48,8 @@ srun -p chanj3 -w isch002 --gpus=1 --pty bash # H100 GPU
 
 ## Fairshare priority 
 
-`sprio -u $USER`: job-level
-`sshare -u $USER`: user-level
+- `sprio -u $USER`: job-level
+- `sshare -u $USER`: user-level
 
 ## Check resource usage after jobs finished
 `seff`: efficiency of the resources
