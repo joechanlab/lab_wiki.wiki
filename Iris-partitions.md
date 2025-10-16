@@ -1,7 +1,6 @@
 | Partition      | Walltime    | Purpose                                  |
 |----------------|-------------|------------------------------------------|
 | interactive    | <= 24 hours | For interactive jobs only                |
-| PI_interactive | <= 7 days   | PI interactive jobs                      |
 | cpushort       | <= 2 hours  | CPU short jobs                           |
 | gpushort       | <= 2 hours  | GPU short jobs                           |
 | cpu (default)  | <= 7 days   | CPU regular jobs                         |
