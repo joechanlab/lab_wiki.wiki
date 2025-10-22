@@ -54,5 +54,6 @@ srun -p chanj3 -w isch002 --gpus=1 --pty bash # H100 GPU
 ## Check resource usage after jobs finished
 `seff`: efficiency of the resources
 
-## Update pending job
-scontrol update
+## Start time estimate
+`squeue --start -j <jobid>`:
+If it prints NA, the scheduler can't yet estimate.
