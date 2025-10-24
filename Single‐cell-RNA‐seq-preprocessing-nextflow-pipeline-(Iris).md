@@ -6,7 +6,6 @@ https://github.com/joechanlab/nf-scrnaseq
 1. Load pre-installed nextflow conda environment
 
 ```bash
-module load anaconda
 conda activate /usersoftware/chanj3/nextflow
 ```
 
