@@ -57,3 +57,7 @@ srun -p chanj3 -w isch002 --gpus=1 --pty bash # H100 GPU
 ## Start time estimate
 `squeue --start -j <jobid>`:
 If it prints NA, the scheduler can't yet estimate.
+
+# Storage
+## Shared data
+- `/data1/collab002/sail/shared/data/collaborators/rudin-charles-lab/`
