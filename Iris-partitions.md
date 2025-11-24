@@ -60,4 +60,4 @@ If it prints NA, the scheduler can't yet estimate.
 
 # Storage
 ## Shared data
-- `/data1/collab002/sail/shared/data/collaborators/rudin-charles-lab/`
+- SAIL: `/data1/collab002/sail/shared/data/collaborators/rudin-charles-lab/`
