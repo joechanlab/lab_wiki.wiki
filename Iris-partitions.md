@@ -61,3 +61,7 @@ If it prints NA, the scheduler can't yet estimate.
 # Storage
 ## Shared data
 - SAIL: `/data1/collab002/sail/shared/data/collaborators/rudin-charles-lab/`
+- MSK-IMPACT BAM files: /data1/share001/share/impact_12_245/
+- MSK-IMPACT key file: /data1/share001/share/impact_12_245.key.txt
+- MSK-ACCESS BAM files: /data1/share001/share/access_12_245/
+- MSK-ACCESS key file: /data1/share001/share/access_12_245.key.txt
