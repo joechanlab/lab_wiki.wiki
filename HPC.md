@@ -92,3 +92,4 @@ to inspect the progress of the rsync.
 
 # Tools
 * Singularity: https://github.com/joechanlab/lab_wiki/wiki/Singularity
+* Cyberduck: https://github.com/joechanlab/lab_wiki/wiki/cyberduck
