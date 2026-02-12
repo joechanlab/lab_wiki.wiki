@@ -6,6 +6,7 @@
    * [Singularity][singularity]
    * [Conda][conda]
    * [Snapshots][snapshots]
+   * [Cyberduck][cyberduck]
    * [Sailpoint][sailpoint]
 * [Analysis tips and tricks][analysis]
    * [GitHub][github]
@@ -27,3 +28,4 @@
 [vscode]: https://github.com/joechanlab/lab_wiki/wiki/Visual-Studio-Code-Cursor
 [sailpoint]: https://github.com/joechanlab/lab_wiki/wiki/SailPoint-Group-Management-(for-Admin)
 [ai]: https://github.com/joechanlab/lab_wiki/wiki/Enterprise-AI-portal
+[cyberduck]: https://github.com/joechanlab/lab_wiki/wiki/cyberduck
