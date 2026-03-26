@@ -1,6 +1,5 @@
 [Home][home]
 * [Onboarding][onboarding]
-* [Lab meeting schedule][labmeeting]
 * [HPC][hpc]
    * [Partitions][partitions]
    * [Singularity][singularity]
