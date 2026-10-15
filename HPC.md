@@ -16,7 +16,7 @@
 The following channels exist on the MSKCC Slack workspace to deal with issues relating to HPC services and are the fastest modes of communication with the HPC team:
 
 * hpc_mskcc: Support for all things HPC.
-* hpc-ondemand: Support for any On Demand service provided by HPC (e.g. Lilac On Demand).
+* hpc-ondemand: Support for any On Demand service provided by HPC (e.g. [Lilac On Demand](https://lilac-interact01.mskcc.org/pun/sys/dashboard)).
 
 ## Iris
 
