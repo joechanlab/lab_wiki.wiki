@@ -39,7 +39,7 @@ When prompted, enter your MSK password to log in to the cluster.
 This is the data transfer node which you can utilize for copying and transferring files: `isxfer01.mskcc.org`
 
 ### Open OnDemand
-For any applications that need a graphical interface, we highly recommend using our web-based tool Open OnDemand via this link: https://isvood001.mskcc.org/pun/sys/dashboard; this allows users to launch different applications within an interactive job on the cluster. 
+For any applications that need a graphical interface, we highly recommend using our web-based tool Open OnDemand via this link: https://iris-ondemand.mskcc.org/; this allows users to launch different applications within an interactive job on the cluster. 
 
 ### User Documentation
 For more detailed information about using the cluster, please feel free to refer to the user documentation attached [here](https://github.mskcc.org/pages/HPC/userdocs/). 
